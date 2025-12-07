@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TP_CalcuFRSV</string>
+    <string name="copied_to_clipboard">Copié dans le presse-papier</string>
+    <string name="copy_tooltip">Copier dans le presse-papier</string>
+</resources>

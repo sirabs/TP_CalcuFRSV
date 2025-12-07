@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+        <!-- Style pour les boutons normaux -->
+        <style name="CalcNormal">
+            <item name="android:layout_width">0dp</item>
+            <item name="android:layout_height">70dp</item>
+            <item name="android:layout_weight">1</item>
+            <item name="android:layout_margin">4dp</item>
+            <item name="android:background">@drawable/button_shape_normal</item>
+            <item name="android:textColor">@color/white</item>
+            <item name="android:textSize">20sp</item>
+        </style>
+
+        <!-- Style pour les boutons opérateurs -->
+        <style name="CalcOperator">
+            <item name="android:layout_width">0dp</item>
+            <item name="android:layout_height">70dp</item>
+            <item name="android:layout_weight">1</item>
+            <item name="android:layout_margin">4dp</item>
+            <item name="android:background">@drawable/button_shape_operator</item>
+            <item name="android:textColor">@color/white</item>
+            <item name="android:textSize">20sp</item>
+        </style>
+
+
+
+
+
+
+</resources>
